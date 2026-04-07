@@ -1,0 +1,90 @@
+{
+  "calculator_features": [
+    "AMHquantitatively(concentrationng/ml)",
+    "BMI",
+    "Embryo_quality",
+    "FSHinitial(mIU/ml)number",
+    "FreeT4initial(pmol/L)number",
+    "Height",
+    "Initialprolactin(mIU/L)",
+    "LH(mIU/ml)number",
+    "Periovulatoryestradiol(pmol/L)number",
+    "TSHinitial(IU/ml)number"
+  ],
+  "feature_meta": {
+    "AMHquantitatively(concentrationng/ml)": {
+      "type": "numeric",
+      "min": 0.01,
+      "max": 12.2,
+      "mean": 2.2476949152542374
+    },
+    "BMI": {
+      "type": "numeric",
+      "min": 16.16,
+      "max": 39.36,
+      "mean": 22.45824175824176
+    },
+    "Embryo_quality": {
+      "type": "categorical",
+      "options": [
+        "AA",
+        "AB",
+        "BA",
+        "BB",
+        "BC"
+      ]
+    },
+    "FSHinitial(mIU/ml)number": {
+      "type": "numeric",
+      "min": 2.25,
+      "max": 96.0,
+      "mean": 10.170401606425703
+    },
+    "FreeT4initial(pmol/L)number": {
+      "type": "numeric",
+      "min": 1.05,
+      "max": 112.0,
+      "mean": 13.050354330708661
+    },
+    "Height": {
+      "type": "numeric",
+      "min": 150.0,
+      "max": 186.0,
+      "mean": 166.56617647058823
+    },
+    "Initialprolactin(mIU/L)": {
+      "type": "numeric",
+      "min": 7.0,
+      "max": 1200.0,
+      "mean": 356.7530275229358
+    },
+    "LH(mIU/ml)number": {
+      "type": "numeric",
+      "min": 1.56,
+      "max": 87.0,
+      "mean": 13.15231666666667
+    },
+    "Periovulatoryestradiol(pmol/L)number": {
+      "type": "numeric",
+      "min": 14.0,
+      "max": 3300.0,
+      "mean": 562.9419742489271
+    },
+    "TSHinitial(IU/ml)number": {
+      "type": "numeric",
+      "min": 0.05,
+      "max": 13.9,
+      "mean": 1.9684810126582277
+    }
+  },
+  "target_labels": {
+    "Outcome": "Имплантация (Outcome)",
+    "pregnancydevelopmentat12weeks:0-no.1-yes": "Беременность на 12 неделях",
+    "pregnancydevelopmentmorethan22weeks0-no.1-yes": "Беременность >22 недель"
+  },
+  "model_performance": {
+    "Outcome": 0.6650586484453761,
+    "pregnancydevelopmentat12weeks:0-no.1-yes": 0.6437055294289805,
+    "pregnancydevelopmentmorethan22weeks0-no.1-yes": 0.608989959704376
+  }
+}
